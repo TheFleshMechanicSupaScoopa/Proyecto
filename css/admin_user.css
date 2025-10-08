@@ -1,0 +1,105 @@
+@import url(../css/materias.css);
+
+/* Estilos para alumnos.html */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #16a085;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.alumnos-container {
+    background: #fff;
+    padding: 2rem 2.5rem;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    min-width: 400px;
+    max-width: 700px;
+    text-align: center;
+    border: 1.5px solid #16a085;
+    position: absolute;
+    left: 350px;
+    top: 120px;
+    margin-left: 300px;
+    margin-right: 100px;
+    animation: fadeInAlumnos 0.8s cubic-bezier(.42,0,.58,1);
+    align-self: flex-start;
+}
+
+@keyframes fadeInAlumnos {
+    from { opacity: 0; transform: translateY(40px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+.alumnos-container h2 {
+    color: #16a085;
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px #6dd5fa;
+}
+
+.alumnos-table {
+    width: 100%;
+    margin: 0 auto 1.5rem auto;
+    background: #f8fbff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(41,128,185,0.08);
+}
+.alumnos-table th, .alumnos-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: left;
+    font-size: 1.08rem;
+}
+.alumnos-table th {
+    background: linear-gradient(90deg, #16a085 70%, #16a085 100%);
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.alumnos-table tr:hover {
+    background-color: #eaf6fb;
+    box-shadow: 0 2px 8px rgba(41,128,185,0.08);
+}
+.alumnos-table tr:last-child td {
+    border-bottom: none;
+}
+.icon-alumno {
+    font-size: 1.2rem;
+    margin-right: 0.5rem;
+    opacity: 0.85;
+    filter: drop-shadow(0 1px 2px #2980b955);
+    transition: transform 0.2s;
+}
+.alumnos-table tr:hover .icon-alumno {
+    transform: scale(1.15) rotate(-8deg);
+}
+.btn-alumnos {
+    margin-top: 1.2rem;
+    padding: 0.7rem 1.5rem;
+    background: #16a085;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(41,128,185,0.12);
+    transition: background 0.2s, transform 0.2s;
+}
+.btn-alumnos:hover {
+    background: #6dd5fa;
+    color: #2980b9;
+    transform: scale(1.05);
+}

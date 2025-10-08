@@ -20,11 +20,11 @@
         <h4 class="sidebar-title">Menú</h4>
         <ul class="nav flex-column">
           <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../Menu/menu.html">Inicio</a></li>
-          <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../Docentes/#">Docente</a></li>
+          <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../Docentes/docentes.php">Docente</a></li>
           <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../Materias/materias.html">Materias</a></li>
           <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../Calificaciones/calificaciones.html">Calificaciones</a></li>
-          <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../Alumnos/#">Alumnos</a></li>
-          <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../Grupos/#">Grupos</a></li>
+          <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../Alumnos/alumnos.html">Alumnos</a></li>
+          <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../Grupos/grupos.html">Grupos</a></li>
           <li class="nav-item sidebar-item"><a class="nav-link text-white" href="../index.html">Cerrar Sesión</a></li>
         </ul>
       </nav>
@@ -34,55 +34,53 @@
 
     <div class="calificaciones-container">
 
-        <h2>Calificaciones</h2>
 
-        <table>
-
-            <thead>
-
-                <tr>
-                    <th class="Materia">Materia</th>
-                    <th class="Calificacion">Calificación</th>
-                </tr>
-
-            </thead>
-
-            <tbody>
-
-                <tr class="aprobado">
-                    <td>Matemáticas</td>
-                    <td>8.5</td>
-                </tr>
-
-                <tr class="reprobado">
-                    <td>Historia</td>
-                    <td>2.4</td>
-                </tr>
-
-                <tr class="aprobado">
-                    <td>Biología</td>
-                    <td>9.0</td>
-                </tr>
-                
-                <tr class="reprobado">
-                    <td>Química</td>
-                    <td>5.9</td>
-                </tr>
-
-                <tr class="aprobado">
-                    <td>Español</td>
-                    <td>7.6</td>
-                </tr>
-
-            </tbody>
-
-        </table>
-
-       <center><button onclick="window.location.href='../Menu/menu.html'" style="margin-top:1.2rem;padding:0.7rem 1.5rem;background:#009621b7;color:#fff;border:none;border-radius:6px;font-size:1rem;cursor:pointer;">Volver al menú</button></center>
-
+    <h2>Calificaciones</h2>
+    <div class="search-bar animated-item" style="margin-bottom:1.2rem;text-align:right;">
+      <input type="text" id="searchInput" class="form-control" placeholder="Buscar alumno o materia..." style="max-width:300px;display:inline-block;">
     </div>
-
-     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <div class="table-responsive animated-item">
+      <table class="table table-striped calificaciones-table" id="calificacionesTable">
+        <thead>
+          <tr>
+            <th>Alumno</th>
+            <th>Materia</th>
+            <th>Calificación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="aprobado">
+            <td>Juan Pérez</td>
+            <td>Matemáticas</td>
+            <td>8.5</td>
+          </tr>
+          <tr class="reprobado">
+            <td>María López</td>
+            <td>Historia</td>
+            <td>2.4</td>
+          </tr>
+          <tr class="aprobado">
+            <td>Carlos Ramírez</td>
+            <td>Biología</td>
+            <td>9.0</td>
+          </tr>
+          <tr class="reprobado">
+            <td>Ana Torres</td>
+            <td>Química</td>
+            <td>5.9</td>
+          </tr>
+          <tr class="aprobado">
+            <td>Luis Gómez</td>
+            <td>Español</td>
+            <td>7.6</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="animated-item" style="text-align:center; margin-top:1.2rem;">
+      <button onclick="window.location.href='../Menu/menu.html'" class="btn-calificaciones">Volver al Inicio</button>
+    </div>
+    <script src="calificaciones.js"></script>
 
 </body>
 

@@ -1,0 +1,212 @@
+.sidebar {
+      background-color: #009621;
+      min-height: 100vh;
+      color: white;
+      padding: 1rem;
+      max-width: 220px;
+      min-width: 140px;
+    }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #e9f5ec 60%, #c3e6cb 100%);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.materias-container {
+    background: #fff;
+    padding: 2rem 2.5rem;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    min-width: 400px;
+    max-width: 520px;
+    text-align: center;
+    border: 1.5px solid #c3e6cb;
+    position: absolute;
+    left: 150px;
+    top: 40px;
+    margin-left: 0;
+    margin-right: 100px;
+    animation: fadeInMaterias 0.8s cubic-bezier(.42,0,.58,1);
+    align-self: flex-start;
+}
+
+@keyframes fadeInMaterias {
+    from { opacity: 0; transform: translateY(40px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+.materias-container h2 {
+    color: #000000;
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px #c3e6cb;
+}
+.materias-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 350px;
+}
+.materias-list li {
+    background: linear-gradient(90deg, #e9f5ec 70%, #c3e6cb 100%);
+    color: #009621;
+    margin-bottom: 0.7rem;
+    padding: 0.7rem 0;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(0,150,33,0.08);
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    border: 1px solid #00962133;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    justify-content: flex-start;
+    padding-left: 1.2rem;
+    position: relative;
+}
+.icon-materia {
+    font-size: 1.3rem;
+    margin-right: 0.5rem;
+    opacity: 0.85;
+    filter: drop-shadow(0 1px 2px #00962155);
+    transition: transform 0.2s;
+}
+.materias-list li:hover {
+    background: linear-gradient(90deg, #c3e6cb 70%, #e9f5ec 100%);
+    transform: scale(1.03);
+    box-shadow: 0 4px 16px rgba(0,150,33,0.14);
+    border-color: #009621b7;
+}
+.materias-list li:hover .icon-materia {
+    transform: scale(1.15) rotate(-8deg);
+}
+@media (max-width: 500px) {
+    .materias-container {
+        padding: 1.2rem 0.5rem;
+        min-width: 90vw;
+        max-width: 98vw;
+    }
+    .materias-container h2 {
+        font-size: 1.1rem;
+    }
+    .materias-list li {
+        font-size: 0.95rem;
+        padding: 0.5rem 0 0.5rem 1rem;
+    }
+}
+.container-fluid.sidebar-animate {
+    max-width: 240px;
+    min-width: 160px;
+    padding: 2rem 1rem 1.2rem 1rem;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #009621 80%, #00c96a 100%);
+    box-shadow: 2px 0 16px rgba(0,150,33,0.12);
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+@keyframes fadeInSidebar {
+    from { opacity: 0; transform: translateX(-40px);}
+    to { opacity: 1; transform: translateX(0);}
+}
+.sidebar-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 1.2rem;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 2px 8px #007a1a;
+}
+.sidebar .nav-link {
+    background: rgba(255,255,255,0.10);
+    border-radius: 8px;
+    margin-bottom: 0.7rem;
+    padding: 0.7rem 1rem;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: background 0.2s, transform 0.2s;
+    color: #fff;
+    text-align: left;
+    box-shadow: 0 2px 8px rgba(0,150,33,0.08);
+}
+.sidebar .nav-link:hover {
+    background: #00c96a;
+    color: #fff;
+    transform: scale(1.05);
+}
+.sidebar-item {
+    opacity: 0;
+    transform: translateX(-20px);
+    animation: fadeInSidebarItem 0.6s forwards;
+}
+.sidebar-item:nth-child(1) { animation-delay: 0.2s; }
+.sidebar-item:nth-child(2) { animation-delay: 0.4s; }
+.sidebar-item:nth-child(3) { animation-delay: 0.6s; }
+.sidebar-item:nth-child(4) { animation-delay: 0.8s; }
+.sidebar-item:nth-child(5) { animation-delay: 1.0s; }
+.sidebar-item:nth-child(6) { animation-delay: 1.2s; }
+.sidebar-item:nth-child(7) { animation-delay: 1.4s; }
+@keyframes fadeInSidebarItem {
+    to { opacity: 1; transform: translateX(0);}
+}
+.animate-materias {
+    animation: fadeInMateriasContainer 0.8s cubic-bezier(.42,0,.58,1);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    border-radius: 18px;
+    background: #fff;
+    padding: 2rem 2.5rem;
+    position: relative;
+    z-index: 2;
+}
+@keyframes fadeInMateriasContainer {
+    from { opacity: 0; transform: scale(0.95) translateY(40px);}
+    to { opacity: 1; transform: scale(1) translateY(0);}
+}
+.animate-materias .animated-item {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInItem 0.6s forwards;
+}
+.animate-materias .animated-item:nth-child(1) { animation-delay: 0.2s; }
+.animate-materias .animated-item:nth-child(2) { animation-delay: 0.4s; }
+.animate-materias .animated-item:nth-child(3) { animation-delay: 0.6s; }
+.animate-materias .animated-item:nth-child(4) { animation-delay: 0.8s; }
+.animate-materias .animated-item:nth-child(5) { animation-delay: 1.0s; }
+.animate-materias .animated-item:nth-child(6) { animation-delay: 1.2s; }
+.animate-materias .animated-item:nth-child(7) { animation-delay: 1.4s; }
+.animate-materias .animated-item:nth-child(8) { animation-delay: 1.6s; }
+@keyframes fadeInItem {
+    to { opacity: 1; transform: translateY(0);}
+}
+.btn-materias {
+    margin-top:1.2rem;
+    padding:0.7rem 1.5rem;
+    background:#009621b7;
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    font-size:1rem;
+    cursor:pointer;
+    box-shadow: 0 2px 8px rgba(0,150,33,0.08);
+    transition: background 0.2s, transform 0.2s;
+}
+.btn-materias:hover {
+    background: #007a1a;
+    transform: scale(1.05);
+}

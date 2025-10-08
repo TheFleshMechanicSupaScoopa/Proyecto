@@ -1,0 +1,538 @@
+/* Estilos para la barra lateral */
+.sidebar {
+    background-color: #009621; /* Color de fondo verde */
+    min-height: 100vh; /* Altura mínima del 100% del viewport */
+    color: white; /* Color de texto blanco */
+    padding: 1rem; /* Espaciado interno */
+    max-width: 220px; /* Ancho máximo de la barra */
+    min-width: 140px; /* Ancho mínimo */
+}
+
+/* Estilos generales del cuerpo de la página */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; /* Tipografía principal */
+    background: white; /* Color de fondo claro por defecto */
+    color: black; /* Color de texto negro por defecto */
+    margin: 0; /* Elimina márgenes */
+    padding: 0; /* Elimina relleno */
+    display: flex; /* Uso de Flexbox para centrar */
+    align-items: center; /* Centra verticalmente */
+    justify-content: center; /* Centra horizontalmente */
+    height: 100vh; /* Ocupa toda la altura de la ventana */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Contenedor principal de las calificaciones */
+.calificaciones-container {
+    background: #fff; /* Fondo blanco */
+    padding: 2.5rem 2.5rem; /* Relleno interno */
+    border-radius: 18px; /* Bordes redondeados */
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12); /* Sombra */
+    min-width: 400px; /* Ancho mínimo */
+    max-width: 700px; /* Ancho máximo */
+    margin: 40px auto; /* Márgenes verticales y centrado horizontal */
+    text-align: center; /* Alineación de texto al centro */
+    border: 1.5px solid #009621; /* Borde verde */
+    display: flex; /* Flexbox */
+    flex-direction: column; /* Dirección en columna */
+    align-items: center; /* Centrado horizontal de contenido */
+    justify-content: center; /* Centrado vertical */
+    animation: fadeInCalificaciones 0.8s cubic-bezier(.42,0,.58,1); /* Animación de entrada */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Animación para aparecer desde abajo */
+@keyframes fadeInCalificaciones {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Estilos para títulos */
+h2 {
+    text-align: center; /* Centrado */
+    color: #000000; /* Color negro */
+    margin-bottom: 1.5rem; /* Espaciado inferior */
+    transition: color 0.3s ease;
+}
+
+/* Estilos para tablas */
+table {
+    width: 100%; /* Ocupa todo el ancho disponible */
+    border-collapse: collapse; /* Colapsa bordes */
+    margin-bottom: 1rem; /* Margen inferior */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Celdas de la tabla */
+th, td {
+    padding: 0.9rem; /* Relleno interno */
+    text-align: center; /* Alineación al centro */
+    font-size: 1.08rem;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Estilos personalizados para tabla de calificaciones */
+.calificaciones-table {
+    width: 90%; /* Ocupa 90% del ancho disponible */
+    margin: 0 auto 1.5rem auto; /* Centrado horizontal y margen inferior */
+    background: #f8fbff; /* Fondo claro */
+    border-radius: 14px; /* Bordes redondeados */
+    overflow: hidden; /* Oculta desbordamiento */
+    box-shadow: 0 2px 8px rgba(41,128,185,0.08); /* Sombra ligera */
+    text-align: center; /* Texto centrado */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Encabezado de la tabla */
+.calificaciones-table th {
+    background: linear-gradient(90deg, #009621 70%, #6dd5fa 100%); /* Degradado verde a azul */
+    color: #fff; /* Texto blanco */
+    font-weight: 600; /* Fuente más gruesa */
+    letter-spacing: 1px; /* Espaciado entre letras */
+    border-top-left-radius: 12px; /* Esquina superior izquierda redondeada */
+    border-top-right-radius: 12px; /* Esquina superior derecha redondeada */
+    border-bottom: 1px solid #e0e0e0;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efecto hover en filas */
+.calificaciones-table tr:hover {
+    background-color: #eaf6fb; /* Cambio de color al pasar el mouse */
+    box-shadow: 0 2px 8px rgba(41,128,185,0.08); /* Sombra */
+}
+
+/* Elimina borde inferior de la última fila */
+.calificaciones-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Estilos para aprobados */
+.aprobado {
+    background: #d4edda !important; /* Fondo verde claro */
+    color: #155724; /* Texto verde oscuro */
+    font-weight: bold; /* Negrita */
+}
+
+/* Estilos para reprobados */
+.reprobado {
+    background: #f8d7da !important; /* Fondo rojo claro */
+    color: #721c24; /* Texto rojo oscuro */
+    font-weight: bold; /* Negrita */
+}
+
+/* Botón de acción en calificaciones */
+.btn-calificaciones {
+    margin-top: 1.2rem; /* Margen superior */
+    padding: 0.7rem 1.5rem; /* Relleno */
+    background: #009621b7; /* Verde semi-transparente */
+    color: #fff; /* Texto blanco */
+    border: none; /* Sin borde */
+    border-radius: 6px; /* Bordes redondeados */
+    font-size: 1rem; /* Tamaño de fuente */
+    cursor: pointer; /* Cambia a cursor de clic */
+    box-shadow: 0 2px 8px rgba(41,128,185,0.12); /* Sombra */
+    transition: background 0.2s, transform 0.2s;
+    width: 220px;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover para botón */
+.btn-calificaciones:hover {
+    background: #6dd5fa; /* Fondo azul claro */
+    color: #009621; /* Texto verde */
+    transform: scale(1.05); /* Efecto de zoom */
+}
+
+/* Barra de búsqueda */
+.search-bar input[type="text"] {
+    border-radius: 8px; /* Bordes redondeados */
+    border: 1.5px solid #00962155; /* Borde verde claro */
+    padding: 0.6rem 1rem; /* Relleno */
+    font-size: 1rem; /* Tamaño de fuente */
+    box-shadow: 0 2px 8px rgba(41,128,185,0.08); /* Sombra */
+    transition: border 0.2s;
+}
+
+/* Enfocar en input */
+.search-bar input[type="text"]:focus {
+    border-color: #009621; /* Cambia borde al verde */
+    outline: none; /* Elimina contorno */
+}
+
+/* Título en la barra lateral */
+.sidebar-title {
+    font-size: 1.4rem; /* Tamaño grande */
+    font-weight: 700; /* Negrita */
+    letter-spacing: 1px; /* Espaciado entre letras */
+    margin-bottom: 1.2rem; /* Margen inferior */
+    text-align: center; /* Centrado */
+    color: #fff; /* Blanco */
+    text-shadow: 0 2px 8px #007a1a; /* Sombra */
+}
+
+/* Enlaces en la barra lateral */
+.sidebar .nav-link {
+    background: rgba(255,255,255,0.10); /* Fondo blanco semi-transparente */
+    border-radius: 8px; /* Bordes redondeados */
+    margin-bottom: 0.7rem; /* Espaciado inferior */
+    padding: 0.7rem 1rem; /* Relleno */
+    font-size: 1.05rem; /* Tamaño de fuente */
+    font-weight: 500; /* Seminegrita */
+    transition: background 0.2s, transform 0.2s;
+    color: #fff; /* Texto blanco */
+    text-align: left; /* Alineado a la izquierda */
+    box-shadow: 0 2px 8px rgba(0,150,33,0.08); /* Sombra */
+}
+
+/* Efecto hover en enlaces */
+.sidebar .nav-link:hover {
+    background: #00c96a; /* Fondo verde más claro */
+    color: #fff; /* Texto blanco */
+    transform: scale(1.05); /* Escalado */
+}
+
+/* Animación secuencial de ítems */
+.sidebar-item {
+    opacity: 0;
+    transform: translateX(-20px);
+    animation: fadeInSidebarItem 0.6s forwards;
+}
+.sidebar-item:nth-child(1) { animation-delay: 0.2s; }
+.sidebar-item:nth-child(2) { animation-delay: 0.4s; }
+.sidebar-item:nth-child(3) { animation-delay: 0.6s; }
+.sidebar-item:nth-child(4) { animation-delay: 0.8s; }
+.sidebar-item:nth-child(5) { animation-delay: 1.0s; }
+.sidebar-item:nth-child(6) { animation-delay: 1.2s; }
+.sidebar-item:nth-child(7) { animation-delay: 1.4s; }
+
+/* Animación para aparición de ítems en barra lateral */
+@keyframes fadeInSidebarItem {
+    to { opacity: 1; transform: translateX(0); }
+}
+
+/* Animación de contenedor de materias */
+.animate-materias {
+    animation: fadeInMateriasContainer 0.8s cubic-bezier(.42,0,.58,1); /* Animación */
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12); /* Sombra */
+    border-radius: 18px; /* Bordes redondeados */
+    background: #fff; /* Fondo blanco */
+    padding: 2rem 2.5rem; /* Relleno */
+    position: relative;
+    z-index: 2;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Animación de aparición para materias */
+@keyframes fadeInMateriasContainer {
+    from { opacity: 0; transform: scale(0.95) translateY(40px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* Animaciones para ítems individuales dentro del contenedor */
+.animate-materias .animated-item {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInItem 0.6s forwards;
+}
+.animate-materias .animated-item:nth-child(1) { animation-delay: 0.2s; }
+.animate-materias .animated-item:nth-child(2) { animation-delay: 0.4s; }
+.animate-materias .animated-item:nth-child(3) { animation-delay: 0.6s; }
+.animate-materias .animated-item:nth-child(4) { animation-delay: 0.8s; }
+.animate-materias .animated-item:nth-child(5) { animation-delay: 1.0s; }
+.animate-materias .animated-item:nth-child(6) { animation-delay: 1.2s; }
+.animate-materias .animated-item:nth-child(7) { animation-delay: 1.4s; }
+.animate-materias .animated-item:nth-child(8) { animation-delay: 1.6s; }
+
+/* Animación de entrada */
+@keyframes fadeInItem {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Contenedor animado de barra lateral */
+.container-fluid.sidebar-animate {
+    max-width: 240px; /* Ancho máximo */
+    min-width: 160px; /* Ancho mínimo */
+    padding: 2rem 1rem 1.2rem 1rem; /* Relleno */
+    position: fixed; /* Fijado a la izquierda */
+    left: 0;
+    top: 0;
+    height: 100vh; /* Ocupa toda la altura */
+    background: linear-gradient(135deg, #009621 80%, #00c96a 100%); /* Degradado */
+    box-shadow: 2px 0 16px rgba(0,150,33,0.12); /* Sombra */
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    z-index: 10; /* Capas */
+    display: flex; /* Flexbox */
+    flex-direction: column; /* Dirección en columna */
+    align-items: center; /* Centrado horizontal */
+}
+
+/* Estilo de materia */
+.Materia {
+    text-align: center;
+}
+
+/* Estilo de calificación */
+.Calificacion {
+    text-align: center;
+}
+
+/* --------- Labels --------- */
+label {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: black; /* Color por defecto para tema claro */
+    transition: color 0.3s ease;
+}
+
+/* Tema oscuro/azul con tonos negros */
+body.dark-theme {
+    background-color: #001529; /* azul muy oscuro */
+    color: #a0c4ff; /* texto azul claro */
+}
+
+/* Cambiar color de contenedores, tablas, botones, etc. para tema oscuro */
+body.dark-theme .calificaciones-container {
+    background-color: #0a1a2b;
+    color: #a0c4ff;
+}
+
+body.dark-theme table {
+    background-color: #162a4a;
+    color: #a0c4ff;
+}
+
+body.dark-theme table th,
+body.dark-theme table td {
+    border-color: #2c446b;
+    color: #a0c4ff;
+}
+
+body.dark-theme .calificaciones-table th {
+    background: linear-gradient(90deg, #006622 70%, #3a82b5 100%);
+    color: #d0e6ff;
+    border-bottom: 1px solid #2c446b;
+}
+
+body.dark-theme .btn-calificaciones {
+    background-color: #0d2a5b;
+    color: #a0c4ff;
+    border: 1px solid #144d8c;
+}
+
+body.dark-theme .btn-calificaciones:hover {
+    background-color: #144d8c;
+    color: white;
+}
+
+/* Modal con tema oscuro */
+body.dark-theme .modal-content {
+    background-color: #0a1a2b;
+    color: #a0c4ff;
+    border-color: #144d8c !important;
+}
+
+body.dark-theme .modal-header .btn-close {
+    filter: invert(1); /* para que el botón cerrar sea visible en fondo oscuro */
+}
+
+/* Cambiar color de labels en tema oscuro */
+body.dark-theme label {
+    color: #a0c4ff;
+}
+
+/* Ajustes para aprobados y reprobados, mantiene buen contraste */
+.aprobado {
+    background: #d4edda !important; /* Fondo verde claro */
+    color: #155724; /* Texto verde oscuro */
+    font-weight: bold;
+}
+
+.reprobado {
+    background: #f8d7da !important; /* Fondo rojo claro */
+    color: #721c24; /* Texto rojo oscuro */
+    font-weight: bold;
+}
+
+/* Placeholder en tema oscuro */
+body.dark-theme ::-webkit-input-placeholder {
+    color: #ffffff; /* Blanco para navegadores basados en WebKit */
+    opacity: 1; /* Para asegurar visibilidad */
+}
+
+body.dark-theme :-moz-placeholder {
+    color: #ffffff; /* Firefox 18- */
+    opacity: 1;
+}
+
+body.dark-theme ::-moz-placeholder {
+    color: #ffffff; /* Firefox 19+ */
+    opacity: 1;
+}
+
+body.dark-theme :-ms-input-placeholder {
+    color: #ffffff; /* Internet Explorer 10+ */
+    opacity: 1;
+}
+
+/* Cambiar color del encabezado "No.Control" en tema oscuro */
+body.dark-theme table.calificaciones-table th:first-child {
+    color: #80b3ff; /* Azul claro que combina con tema oscuro */
+    font-weight: 700; /* Opcional para resaltar */
+}
+
+  /* ================== TEMA OSCURO PERSONALIZADO =================== */
+
+    body.dark-theme {
+      background-color: #0d1b2a;
+      color: #e0f2f1;
+    }
+
+    body.dark-theme .calificaciones-container {
+      background-color: #0f1e33;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 255, 157, 0.3);
+    }
+
+    body.dark-theme table th {
+      background: linear-gradient(to right, #00ff9d, #009671);
+      color: #0d1b2a;
+    }
+
+    body.dark-theme table td {
+      background-color: #112a40;
+      color: #e0f2f1;
+    }
+
+    body.dark-theme .table-striped > tbody > tr:nth-of-type(odd) {
+      background-color: #0f2536;
+    }
+
+    body.dark-theme .form-control {
+      background-color: #0f2536;
+      color: #e0f2f1;
+      border: 1px solid #00ff9d;
+    }
+
+    body.dark-theme .form-floating > label {
+      color: #b2dfdb;
+    }
+
+    body.dark-theme .form-control:focus {
+      border-color: #00ff9d;
+      box-shadow: 0 0 5px #00ff9d;
+      background-color: #112a40;
+    }
+
+    body.dark-theme .modal-content {
+      background-color: #112a40;
+      color: #e0f2f1;
+      border: 2px solid #00ff9d;
+    }
+
+    body.dark-theme .btn-calificaciones {
+      background-color: transparent;
+      border: 2px solid #00ff9d;
+      color: #00ff9d;
+    }
+
+    body.dark-theme .btn-calificaciones:hover {
+      background-color: #00ff9d;
+      color: #0d1b2a;
+    }
+
+
+    body.dark-theme img {
+      filter: brightness(0.85);
+    }
+
+    body.dark-theme h2,
+    body.dark-theme h4,
+    body.dark-theme .modal-title {
+      color: #00ff9d;
+    }
+
+    #toggleThemeBtn {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      width: 40px;
+      height: 40px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      z-index: 1050;
+    }
+
+    #themeIcon {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* ===== Modal emergente para mensajes ===== */
+
+    .message-modal {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+    }
+
+    .message-content {
+      background-color: #f8f9fa;
+      color: #212529;
+      padding: 20px 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      max-width: 400px;
+      width: 90%;
+      position: relative;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-align: center;
+      transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    }
+
+    /* Estilos para error */
+    .message-content.error {
+      background-color: #f8d7da;
+      color: #842029;
+      border: 1px solid #f5c2c7;
+    }
+
+    /* Estilos para éxito */
+    .message-content.success {
+      background-color: #d1e7dd;
+      color: #0f5132;
+      border: 1px solid #badbcc;
+    }
+
+    /* Dark theme styles for modal */
+    body.dark-theme .message-content.error {
+      background-color: #5c1e23;
+      color: #f28b82;
+      border: 1px solid #f28b82;
+    }
+    body.dark-theme .message-content.success {
+      background-color: #1e4620;
+      color: #a7d7a5;
+      border: 1px solid #a7d7a5;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 8px;
+      right: 14px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      cursor: pointer;
+      color: inherit;
+    }
